@@ -54,8 +54,8 @@ if (instance_exists(obj_stages)) {
         var text_dia = "Dia " + string(global.current_stage);
 
         draw_text_outline(
-            global.hud_stage_x,
-            global.hud_stage_y,
+            1178,
+            12,
             text_dia,
             c_white,
             c_maroon,
@@ -66,40 +66,25 @@ if (instance_exists(obj_stages)) {
         var text_meta = "Meta: R$ " + string_format(current_goal, 0, 2);
 
         draw_text_outline(
-            global.hud_goal_x,
-            global.hud_goal_y,
+            1178,
+            38,
             text_meta,
             hud_color,
             c_maroon,
             1, 1
         );
-
+		
         // Riscado quando a meta é atingida
         if (goal_met) {
+			var text_w = string_width(text_meta);
+		    var text_h = string_height(text_meta);
+		    var line_y = 38 + text_h / 2;
 
-            var text_w = string_width(text_meta);
-            var text_h = string_height(text_meta);
-            var line_y = global.hud_goal_y + text_h / 2;
+		    draw_set_color(c_maroon);
+		    draw_line_width(1178 - 2, line_y, 1178 + text_w + 2, line_y, 4);
 
-            draw_set_color(c_maroon);
-
-            draw_line_width(
-                global.hud_goal_x - 2,
-                line_y,
-                global.hud_goal_x + text_w + 2,
-                line_y,
-                4
-            );
-
-            draw_set_color(hud_color);
-
-            draw_line_width(
-                global.hud_goal_x - 2,
-                line_y,
-                global.hud_goal_x + text_w + 2,
-                line_y,
-                2
-            );
+		    draw_set_color(hud_color);
+		    draw_line_width(1178 - 2, line_y, 1178 + text_w + 2, line_y, 2);
         }
     }
 }
