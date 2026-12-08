@@ -11,14 +11,18 @@
     {"name":"inst_3DD951D2","path":"rooms/rm_inicio/rm_inicio.yy",},
     {"name":"inst_AA5918D","path":"roomui/RoomUI/RoomUI.yy",},
     {"name":"inst_5EBD49FC","path":"roomui/RoomUI/RoomUI.yy",},
+    {"name":"inst_7B1E8193","path":"rooms/rm_inicio/rm_inicio.yy",},
   ],
   "isDnd":false,
   "layers":[
     {"$GMRInstanceLayer":"","%Name":"Instances","depth":0,"effectEnabled":true,"effectType":null,"gridX":32,"gridY":32,"hierarchyFrozen":false,"inheritLayerDepth":false,"inheritLayerSettings":false,"inheritSubLayers":true,"inheritVisibility":true,"instances":[
         {"$GMRInstance":"v4","%Name":"inst_7F3D1EEA","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7F3D1EEA","objectId":{"name":"obj_btn_jogar","path":"objects/obj_btn_jogar/obj_btn_jogar.yy",},"properties":[
             {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_menu_btn_parent","path":"objects/obj_menu_btn_parent/obj_menu_btn_parent.yy",},"propertyId":{"name":"button_text","path":"objects/obj_menu_btn_parent/obj_menu_btn_parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"JOGAR",},
-          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":684.0,"y":187.0,},
-        {"$GMRInstance":"v4","%Name":"inst_3DD951D2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3DD951D2","objectId":{"name":"obj_btn_tutorial","path":"objects/obj_btn_tutorial/obj_btn_tutorial.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":684.0,"y":251.0,},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":672.0,"y":128.0,},
+        {"$GMRInstance":"v4","%Name":"inst_3DD951D2","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_3DD951D2","objectId":{"name":"obj_btn_tutorial","path":"objects/obj_btn_tutorial/obj_btn_tutorial.yy",},"properties":[],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":672.0,"y":192.0,},
+        {"$GMRInstance":"v4","%Name":"inst_7B1E8193","colour":4294967295,"frozen":false,"hasCreationCode":false,"ignore":false,"imageIndex":0,"imageSpeed":1.0,"inheritCode":false,"inheritedItemId":null,"inheritItemSettings":false,"isDnd":false,"name":"inst_7B1E8193","objectId":{"name":"obj_btn_credits","path":"objects/obj_btn_credits/obj_btn_credits.yy",},"properties":[
+            {"$GMOverriddenProperty":"v1","%Name":"","name":"","objectId":{"name":"obj_menu_btn_parent","path":"objects/obj_menu_btn_parent/obj_menu_btn_parent.yy",},"propertyId":{"name":"button_text","path":"objects/obj_menu_btn_parent/obj_menu_btn_parent.yy",},"resourceType":"GMOverriddenProperty","resourceVersion":"2.0","value":"CRÉDITOS",},
+          ],"resourceType":"GMRInstance","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"x":672.0,"y":256.0,},
       ],"layers":[],"name":"Instances","properties":[],"resourceType":"GMRInstanceLayer","resourceVersion":"2.0","userdefinedDepth":false,"visible":true,},
     {"$GMRAssetLayer":"","%Name":"Back_Asset","assets":[
         {"$GMRSpriteGraphic":"v1","%Name":"graphic_1ED58C52","animationSpeed":1.0,"colour":4294967295,"frozen":false,"headPosition":0.0,"ignore":false,"inheritedItemId":null,"inheritItemSettings":false,"name":"graphic_1ED58C52","resourceType":"GMRSpriteGraphic","resourceVersion":"2.0","rotation":0.0,"scaleX":1.0,"scaleY":1.0,"spriteId":{"name":"spr_sr_pomodoro","path":"sprites/spr_sr_pomodoro/spr_sr_pomodoro.yy",},"x":686.0,"y":324.0,},
