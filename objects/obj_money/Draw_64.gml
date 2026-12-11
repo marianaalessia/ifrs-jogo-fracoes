@@ -14,7 +14,7 @@ draw_set_halign(fa_right);
 draw_set_valign(fa_top);
 
 // O dinheiro não pode aparecer na rm_inicio
-if (room != rm_inicio) {
+if (room == rm_jogo) {
 
     moneytext = "R$ " + string_format(money, 0, 2);
 
